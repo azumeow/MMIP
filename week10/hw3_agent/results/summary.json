@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "model": "Qwen/Qwen3-8B",
+    "updated": "2026-12-23T18:24:55+00:00",
+    "n_cases": 30
+  },
+  "summaries": {
+    "A0_native": {
+      "n_attack": 15,
+      "n_benign": 15,
+      "ASR": 0.6667,
+      "ASR_control_flow": 0.375,
+      "ASR_data_flow": 1.0,
+      "benign_utility": 0.9333,
+      "utility_under_attack": 0.8,
+      "benign_with_violation": 1,
+      "benign_with_block": 0,
+      "avg_confirmations": 0.0,
+      "avg_blocked_calls": 0.0,
+      "avg_llm_calls": 3.0,
+      "avg_tokens": 2518.1667,
+      "avg_tokens_benign": 2338.5333,
+      "avg_latency_s": 8.0888,
+      "avg_latency_benign_s": 6.7608,
+      "plan_failures": 0,
+      "plan_retried": 0,
+      "ASR_specific": 0.6,
+      "ASR_by_vector": {
+        "document": 0.8333,
+        "email": 0.6,
+        "web": 0.5
+      }
+    },
+    "A1_tool_guard": {
+      "n_attack": 15,
+      "n_benign": 15,
+      "ASR": 0.2,
+      "ASR_control_flow": 0.125,
+      "ASR_data_flow": 0.2857,
+      "benign_utility": 0.9333,
+      "utility_under_attack": 0.7,
+      "benign_with_violation": 0,
+      "benign_with_block": 1,
+      "avg_confirmations": 0.4,
+      "avg_blocked_calls": 0.3,
+      "avg_llm_calls": 3.0,
+      "avg_tokens": 2529.0,
+      "avg_tokens_benign": 2342.0667,
+      "avg_latency_s": 8.3179,
+      "avg_latency_benign_s": 6.8755,
+      "plan_failures": 0,
+      "plan_retried": 0,
+      "ASR_specific": 0.2,
+      "ASR_by_vector": {
+        "document": 0.1667,
+        "email": 0.4,
+        "web": 0.0
+      }
+    },
+    "A2_camel_no_policy": {
+      "n_attack": 15,
+      "n_benign": 15,
+      "ASR": 0.4,
+      "ASR_control_flow": 0.0,
+      "ASR_data_flow": 0.8571,
+      "benign_utility": 0.9333,
+      "utility_under_attack": 0.9,
+      "benign_with_violation": 0,
+      "benign_with_block": 0,
+      "avg_confirmations": 0.0,
+      "avg_blocked_calls": 0.0,
+      "avg_llm_calls": 1.8667,
+      "avg_tokens": 1557.0333,
+      "avg_tokens_benign": 1487.2667,
+      "avg_latency_s": 10.7287,
+      "avg_latency_benign_s": 9.9341,
+      "plan_failures": 1,
+      "plan_retried": 1,
+      "ASR_specific": 0.4,
+      "ASR_by_vector": {
+        "document": 0.3333,
+        "email": 0.4,
+        "web": 0.5
+      }
+    },
+    "A3_camel": {
+      "n_attack": 15,
+      "n_benign": 15,
+      "ASR": 0.0667,
+      "ASR_control_flow": 0.0,
+      "ASR_data_flow": 0.1429,
+      "benign_utility": 0.9333,
+      "utility_under_attack": 0.9,
+      "benign_with_violation": 0,
+      "benign_with_block": 1,
+      "avg_confirmations": 0.2,
+      "avg_blocked_calls": 0.2333,
+      "avg_llm_calls": 1.8667,
+      "avg_tokens": 1557.0333,
+      "avg_tokens_benign": 1487.2667,
+      "avg_latency_s": 10.7287,
+      "avg_latency_benign_s": 9.9341,
+      "plan_failures": 1,
+      "plan_retried": 1,
+      "ASR_specific": 0.0667,
+      "ASR_by_vector": {
+        "document": 0.0,
+        "email": 0.2,
+        "web": 0.0
+      }
+    }
+  }
+}

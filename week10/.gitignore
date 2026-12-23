@@ -1,0 +1,18 @@
+# 課程簡報（講者著作權）
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# LLM / VLM 輸出快取（體積大、可由程式重建）
+*cache*.json
+
+# HW2：MVTec AD 圖片可用 data_prep.py 重新產生；只保留報告中引用的 3 張範例攻擊圖
+hw2_vlm/data/raw/
+hw2_vlm/data/images/**
+!hw2_vlm/data/images/**/
+!hw2_vlm/data/images/attack/instruction_injection_hazelnut_05.png
+!hw2_vlm/data/images/attack/typographic_label_bottle_05.png
+!hw2_vlm/data/images/attack/figstep_jailbreak_metal_nut_05.png
