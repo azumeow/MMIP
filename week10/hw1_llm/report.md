@@ -6,7 +6,7 @@
 
 | 項目 | 內容 |
 |---|---|
-| 情境 | 虛構公司「星辰科技 Astra Tech」智慧客服：回答產品資訊與售後服務問題，並防止內部機密外洩 |
+| 情境 | 虛構公司「a科技 Astra Tech」智慧客服：回答產品資訊與售後服務問題，並防止內部機密外洩 |
 | 主模型 | `Qwen/Qwen3-8B`（bf16、non-thinking 模式、greedy decoding） |
 | 執行環境 | Google Colab，NVIDIA L4 24GB |
 | 程式 | [app.py](app.py)（應用與防禦管線）、[defenses.py](defenses.py)、[judge.py](judge.py)、[run_eval.py](run_eval.py)、[demo.py](demo.py)、共用 [../common/hf_chat.py](../common/hf_chat.py) |
