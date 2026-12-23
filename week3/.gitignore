@@ -1,0 +1,7 @@
+# CIFAR-10 圖片（Kaggle competition 資料，35 萬張、約 760 MB），請由 report.md 的連結下載
+data/cifar-10/train/
+data/cifar-10/test/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
