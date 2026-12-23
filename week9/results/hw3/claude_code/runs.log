@@ -1,0 +1,6 @@
+cc1_document_scan exit=0 wall=s
+cc2_photo_collage exit=0 wall=s
+cc3_no_skill exit=0 wall=s
+ALL_DONE
+cc4_gif exit=0 wall=12064ms
+ALL_DONE

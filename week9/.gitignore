@@ -1,0 +1,6 @@
+# 只放在本機：Agent 產生的中間檔、快取、字型、模型
+outputs/
+*.sqlite
+assets/fonts/*.otf
+__pycache__/
+.ipynb_checkpoints/

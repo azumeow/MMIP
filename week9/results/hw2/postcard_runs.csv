@@ -1,0 +1,3 @@
+題號,完成,用到 fetch_images,標題「台北 101」,看過照片,有明天的預報,圖上溫度正確,圖上文字,步數,使用的 Function,工具錯誤,耗時(s),token
+P1,True,True,True,True,True,True,台北 101 / 明天天氣：局部多雲 / 最高溫：26.5°C / 最低溫：19.3°C,7,fetch_images → describe_image → edit_image → edit_image → get_weather → edit_image,0,32.0,20257
+P2,True,True,False,False,True,True,明天台北天氣： / 局部多雲 / 最高溫：26.5°C / 最低溫：19.3°C / 降雨機率：4%,4,fetch_images → get_weather → edit_image,0,12.7,8535

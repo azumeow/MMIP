@@ -1,0 +1,26 @@
+[
+  {
+    "path": "data/hw2/downloads/taipei_101/taipei_101_1.jpg",
+    "title": "File:Taipei Taiwan Taipei-101-Tower-01.jpg",
+    "size": "1280x853",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-101-Tower-01.jpg"
+  },
+  {
+    "path": "data/hw2/downloads/taipei_101/taipei_101_2.jpg",
+    "title": "File:Taipei 101 2009 amk.jpg",
+    "size": "1280x2040",
+    "author": "AngMoKio",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taipei_101_2009_amk.jpg"
+  },
+  {
+    "path": "data/hw2/downloads/taipei_101/taipei_101_3.jpg",
+    "title": "File:Taipei 101 2009 amk-EditMylius.jpg",
+    "size": "1280x2063",
+    "author": "AngMoKio",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taipei_101_2009_amk-EditMylius.jpg"
+  }
+]

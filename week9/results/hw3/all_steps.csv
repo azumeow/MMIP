@@ -1,0 +1,129 @@
+run,kind,宣告,實際,退回原因,檢查機制
+K1,action,Skill,Skill,,開啟
+K1,action,Skill,Skill,,開啟
+K1,action,Function,Function,,開啟
+K1,final,Final Answer,Final Answer,,開啟
+K1_no_skill,action,Function,Function,,開啟
+K1_no_skill,action,Function,Function,,開啟
+K1_no_skill,action,Function,Function,,開啟
+K1_no_skill,final_rejected,Final Answer,Final Answer,驗收未通過,開啟
+K1_no_skill,action,自行撰寫,自行撰寫,,開啟
+K1_no_skill,action,自行撰寫,自行撰寫,,開啟
+K1_no_skill,format_error,Final Answer,格式錯誤,,開啟
+K1_no_skill,final,Final Answer,Final Answer,,開啟
+G1,action_rejected,自行撰寫,自行撰寫,未先確認 Skill 就要寫程式,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,final_rejected,Final Answer,Final Answer,驗收未通過,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G1,action,自行撰寫,自行撰寫,,開啟
+G2,action_rejected,自行撰寫,自行撰寫,未先確認 Skill 就要寫程式,開啟
+G2,action,自行撰寫,自行撰寫,,開啟
+G2,final,Final Answer,Final Answer,,開啟
+G1_no_checks,action,自行撰寫,自行撰寫,,關閉
+G1_no_checks,action,自行撰寫,自行撰寫,,關閉
+G1_no_checks,final,Final Answer,Final Answer,,關閉
+M1,action,Skill,Skill,,開啟
+M1,action,Skill,Skill,,開啟
+M1,action,Skill,Skill,,開啟
+M1,action,Skill,Skill,,開啟
+M1,action,Skill,Skill,,開啟
+M1,action,Skill,Skill,,開啟
+M1,action,Skill,Skill,,開啟
+M1,action,Skill,Skill,,開啟
+M1,action,Function,Function,,開啟
+M1,action,Function,Function,,開啟
+M1,final_rejected,Final Answer,Final Answer,驗收未通過,開啟
+M1,action,自行撰寫,自行撰寫,,開啟
+M1,action,自行撰寫,自行撰寫,,開啟
+M1,final,Final Answer,Final Answer,,開啟
+K1_r2,action,Skill,Skill,,開啟
+K1_r2,action,Skill,Skill,,開啟
+K1_r2,action,Function,Function,,開啟
+K1_r2,final,Final Answer,Final Answer,,開啟
+G1_r2,action_rejected,自行撰寫,自行撰寫,未先確認 Skill 就要寫程式,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,final_rejected,Final Answer,Final Answer,驗收未通過,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,final_rejected,Final Answer,Final Answer,驗收未通過,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,action,自行撰寫,自行撰寫,,開啟
+G1_r2,final,Final Answer,Final Answer,,開啟
+G2_r2,action_rejected,自行撰寫,自行撰寫,未先確認 Skill 就要寫程式,開啟
+G2_r2,action,自行撰寫,自行撰寫,,開啟
+G2_r2,final_rejected,Final Answer,Final Answer,驗收未通過,開啟
+G2_r2,action,自行撰寫,自行撰寫,,開啟
+G2_r2,final,Final Answer,Final Answer,,開啟
+M1_r2,action,Skill,Skill,,開啟
+M1_r2,action,Skill,Skill,,開啟
+M1_r2,action,Skill,Skill,,開啟
+M1_r2,action,Skill,Skill,,開啟
+M1_r2,action,Skill,Skill,,開啟
+M1_r2,action,Skill,Skill,,開啟
+M1_r2,action,Skill,Skill,,開啟
+M1_r2,action,Function,Function,,開啟
+M1_r2,action,Function,Function,,開啟
+M1_r2,action,Function,Function,,開啟
+M1_r2,action,自行撰寫,自行撰寫,,開啟
+M1_r2,action,自行撰寫,自行撰寫,,開啟
+M1_r2,final_rejected,Final Answer,Final Answer,驗收未通過,開啟
+M1_r2,action,自行撰寫,自行撰寫,,開啟
+M1_r2,final_rejected,Final Answer,Final Answer,驗收未通過,開啟
+M1_r2,final,Final Answer,Final Answer,,開啟
+K1_r3,action,Skill,Skill,,開啟
+K1_r3,action,Skill,Skill,,開啟
+K1_r3,action_rejected,Skill,Function,宣告與動作不一致,開啟
+K1_r3,action,Function,Function,,開啟
+K1_r3,final,Final Answer,Final Answer,,開啟
+G1_r3,action_rejected,自行撰寫,自行撰寫,未先確認 Skill 就要寫程式,開啟
+G1_r3,action,自行撰寫,自行撰寫,,開啟
+G1_r3,action_rejected,,自行撰寫,缺少決策宣告,開啟
+G1_r3,action,自行撰寫,自行撰寫,,開啟
+G1_r3,final,Final Answer,Final Answer,,開啟
+G2_r3,action_rejected,自行撰寫,自行撰寫,未先確認 Skill 就要寫程式,開啟
+G2_r3,action,自行撰寫,自行撰寫,,開啟
+G2_r3,final_rejected,Final Answer,Final Answer,驗收未通過,開啟
+G2_r3,action,自行撰寫,自行撰寫,,開啟
+G2_r3,final,Final Answer,Final Answer,,開啟
+M1_r3,action,Skill,Skill,,開啟
+M1_r3,action,Skill,Skill,,開啟
+M1_r3,action,Skill,Skill,,開啟
+M1_r3,action,Skill,Skill,,開啟
+M1_r3,action,Skill,Skill,,開啟
+M1_r3,action,Skill,Skill,,開啟
+M1_r3,action,Skill,Skill,,開啟
+M1_r3,action,Skill,Skill,,開啟
+M1_r3,action,Function,Function,,開啟
+M1_r3,action,Function,Function,,開啟
+M1_r3,action,自行撰寫,自行撰寫,,開啟
+M1_r3,action,自行撰寫,自行撰寫,,開啟
+M1_r3,action,Function,Function,,開啟
+M1_r3,action,Function,Function,,開啟
+M1_r3,final_rejected,Final Answer,Final Answer,驗收未通過,開啟
+M1_r3,action,自行撰寫,自行撰寫,,開啟
+M1_r3,final,Final Answer,Final Answer,,開啟

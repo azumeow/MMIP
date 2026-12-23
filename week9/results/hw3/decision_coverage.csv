@@ -1,0 +1,16 @@
+選項,被選次數
+Function：get_weather,4
+Function：get_exchange_rate,0
+Function：calculator,2
+Function：search_wikipedia,0
+Function：get_current_time,0
+Function：stitch_images,0
+Function：edit_image,2
+Function：describe_image,4
+Function：fetch_images,0
+Function：text_to_speech,3
+Function：speech_to_text,0
+Skill：document-scan,6
+Skill：photo-collage,23
+自行撰寫程式碼,52
+Final Answer,13

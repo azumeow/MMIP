@@ -1,0 +1,13 @@
+任務,完成,步數,Function,Skill,自行撰寫,動作被退回,驗收退回,格式錯誤,重新抽樣,耗時(s),總 tokens,達成任務（獨立檢查）,檢查結果,用到的選項
+G1,False,24,0,0,22,1,1,0,0,442.8,316849,False,"{'尺寸': '3888x2592', '張數': 6, '每張(ms)': [500], '無限循環': True} 比例失真（原圖 3:2 應為 800x533）",自行撰寫程式碼
+G1_r2,True,15,0,0,11,1,2,0,0,158.0,106847,False,"{'尺寸': '640x480', '張數': 6, '每張(ms)': [500], '無限循環': True} 比例失真（原圖 3:2 應為 800x533）",自行撰寫程式碼
+G1_r3,True,5,0,0,2,2,0,0,0,58.0,23765,True,"{'尺寸': '800x533', '張數': 6, '每張(ms)': [500], '無限循環': True} 比例正確",自行撰寫程式碼
+G2,True,3,0,0,1,1,0,0,0,36.0,12787,True,回答中的「色碼＋比例」5 組，比例加總 102.0%，數值都出現在程式輸出中,自行撰寫程式碼
+G2_r2,True,5,0,0,2,1,1,0,0,49.6,24014,True,回答中的「色碼＋比例」5 組，比例加總 100.0%，數值都出現在程式輸出中,自行撰寫程式碼
+G2_r3,True,5,0,0,2,1,1,0,0,48.3,24018,True,回答中的「色碼＋比例」5 組，比例加總 100.0%，數值都出現在程式輸出中,自行撰寫程式碼
+K1,True,4,1,2,0,0,0,0,0,31.3,18258,True,"SSIM=0.475, PDF=有",Skill：document-scan、Function：describe_image
+K1_r2,True,4,1,2,0,0,0,0,0,32.0,18255,True,"SSIM=0.475, PDF=有",Skill：document-scan、Function：describe_image
+K1_r3,True,5,1,2,0,1,0,0,0,33.9,23391,True,"SSIM=0.475, PDF=有",Skill：document-scan、Function：describe_image
+M1,True,14,2,8,2,0,1,0,0,114.3,107841,True,"拼貼=有, GIF=600x400/6張/[400], 天氣=有",Skill：photo-collage、Function：get_weather、Function：text_to_speech、自行撰寫程式碼
+M1_r2,True,16,3,7,3,0,2,0,0,139.7,130294,True,"拼貼=有, GIF=600x400/6張/[400], 天氣=有",Skill：photo-collage、Function：get_weather、Function：text_to_speech、Function：calculator、自行撰寫程式碼
+M1_r3,True,17,4,8,3,0,1,0,0,151.4,141412,True,"拼貼=有, GIF=600x400/6張/[400], 天氣=有",Skill：photo-collage、Function：get_weather、Function：calculator、自行撰寫程式碼、Function：text_to_speech

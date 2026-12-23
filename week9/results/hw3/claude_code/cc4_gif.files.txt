@@ -1,0 +1,7 @@
+./boat.gif
+total 1080
+drwxr-xr-x 4 root root    4096 Dec 23 21:13 .
+drwxr-xr-x 6 root root    4096 Dec 23 21:12 ..
+drwxr-xr-x 3 root root    4096 Dec 23 21:12 .claude
+-rw-r--r-- 1 root root 1082466 Dec 23 21:13 boat.gif
+drwxr-xr-x 2 root root    4096 Dec 23 21:12 photos

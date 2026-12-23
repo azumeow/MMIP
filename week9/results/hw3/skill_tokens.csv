@@ -1,0 +1,9 @@
+層級,何時進入 context,tokens
+Level 1：名稱＋描述（2 個 Skill 合計）,一直在 system prompt 中,264
+Level 2：document-scan 的 SKILL.md 說明,load_skill 之後,720
+Level 3：document-scan/references/modes.md,read_skill_file 之後,304
+Level 3：document-scan/scripts/images_to_pdf.py（原始碼）,永遠不進入（只有執行結果會進來）,234
+Level 3：document-scan/scripts/scan_document.py（原始碼）,永遠不進入（只有執行結果會進來）,2990
+Level 2：photo-collage 的 SKILL.md 說明,load_skill 之後,587
+Level 3：photo-collage/references/presets.md,read_skill_file 之後,425
+Level 3：photo-collage/scripts/make_collage.py（原始碼）,永遠不進入（只有執行結果會進來）,2518

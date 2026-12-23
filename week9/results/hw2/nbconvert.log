@@ -1,0 +1,4 @@
+[NbConvertApp] Converting notebook hw2_multimodal_agent.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 7630555 bytes to hw2_multimodal_agent.ipynb
+exit=0

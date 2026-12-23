@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
+opencv-python-headless
+requests
+PyYAML
+soundfile
+faster-whisper
+sherpa-onnx
+opencc-python-reimplemented
+nbformat
+ipykernel

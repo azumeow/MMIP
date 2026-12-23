@@ -1,0 +1,5 @@
+測試,預期,使用的 Skill,工具呼叫順序,回合數,耗時(s),費用(USD，牌價),可用 Skill 數,模型
+cc1_document_scan,document-scan,document-scan,Skill(document-scan) → Bash → Read → Read,6,11.1,0.117,40,claude-sonnet-5-5
+cc2_photo_collage,photo-collage,photo-collage,Skill(photo-collage) → Bash → Bash → Bash → Read,7,12.4,0.12,40,claude-sonnet-5-5
+cc3_no_skill,（不應使用 Skill）,（無）,Bash,2,3.5,0.08,40,claude-sonnet-5-5
+cc4_gif,（Skill 做不到，應自己寫程式）,（無）,Bash → Bash,3,10.8,0.092,40,claude-sonnet-5-5

@@ -1,0 +1,5 @@
+total 16
+drwxr-xr-x 4 root root 4096 Dec 23 20:54 .
+drwxr-xr-x 5 root root 4096 Dec 23 20:54 ..
+drwxr-xr-x 3 root root 4096 Dec 23 20:54 .claude
+drwxr-xr-x 2 root root 4096 Dec 23 20:54 photos

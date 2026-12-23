@@ -1,0 +1,13 @@
+任務,完成,步數,Function,Skill,自行撰寫,動作被退回,驗收退回,格式錯誤,重新抽樣,耗時(s),總 tokens,達成任務（獨立檢查）,檢查結果,用到的選項
+G1,True,5,0,0,3,1,0,0,0,40.0,22535,True,"{'尺寸': '800x450', '張數': 6, '每張(ms)': [500], '無限循環': True}",自行撰寫程式碼
+G1_r2,True,7,0,0,4,1,1,0,0,62.5,33863,True,"{'尺寸': '800x533', '張數': 6, '每張(ms)': [500], '無限循環': True}",自行撰寫程式碼
+G1_r3,True,7,0,0,4,1,1,0,0,58.7,33088,True,"{'尺寸': '800x533', '張數': 6, '每張(ms)': [500], '無限循環': True}",自行撰寫程式碼
+G2,True,3,0,0,1,1,0,0,0,31.5,12906,True,回答中的色碼 5 個,自行撰寫程式碼
+G2_r2,True,3,0,0,1,1,0,0,0,30.8,12889,True,回答中的色碼 5 個,自行撰寫程式碼
+G2_r3,True,3,0,0,1,1,0,0,0,31.0,12907,True,回答中的色碼 5 個,自行撰寫程式碼
+K1,True,4,1,2,0,0,0,0,0,30.4,18225,True,"SSIM=0.475, PDF=有",Skill：document-scan、Function：describe_image
+K1_r2,True,4,1,2,0,0,0,0,0,33.6,18244,True,"SSIM=0.475, PDF=有",Skill：document-scan、Function：describe_image
+K1_r3,True,4,1,2,0,0,0,0,0,31.8,18253,True,"SSIM=0.475, PDF=有",Skill：document-scan、Function：describe_image
+M1,False,24,4,8,12,0,0,0,0,305.8,271695,False,"拼貼=有, GIF=None/None張/None, 天氣=有",Skill：photo-collage、Function：get_weather、Function：text_to_speech、Function：calculator、Function：edit_image、自行撰寫程式碼
+M1_r2,True,15,2,8,3,0,1,0,0,120.0,118401,True,"拼貼=有, GIF=600x400/6張/[400], 天氣=有",Skill：photo-collage、Function：get_weather、Function：text_to_speech、自行撰寫程式碼
+M1_r3,True,19,4,8,5,0,1,0,0,162.9,165140,True,"拼貼=有, GIF=600x400/6張/[400], 天氣=有",Skill：photo-collage、Function：get_weather、Function：calculator、自行撰寫程式碼、Function：text_to_speech

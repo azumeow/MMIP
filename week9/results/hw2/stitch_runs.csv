@@ -1,0 +1,6 @@
+題號,完成,達成目標,步數,使用的 Function,拼接模式,工具錯誤,格式錯誤,耗時(s),token
+S1,True,True,3,stitch_images → edit_image,panorama,0,0,20.8,5631
+S2,True,True,5,stitch_images → edit_image → describe_image → get_weather,panorama,0,0,35.5,11973
+S3,False,False,10,stitch_images → describe_image → search_wikipedia → search_wikipedia → search_wikipedia → search_wikipedia → search_wikipedia → search_wikipedia → search_wikipedia → search_wikipedia,panorama,2,0,34.6,28885
+S4,True,True,3,stitch_images → describe_image,scans,0,0,12.1,5838
+S5,True,True,3,stitch_images → describe_image,panorama,1,0,12.3,5805

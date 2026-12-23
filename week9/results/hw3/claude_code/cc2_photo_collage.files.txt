@@ -1,0 +1,7 @@
+./collage.jpg
+total 284
+drwxr-xr-x 4 root root   4096 Dec 23 20:54 .
+drwxr-xr-x 4 root root   4096 Dec 23 20:54 ..
+drwxr-xr-x 3 root root   4096 Dec 23 20:54 .claude
+-rw-r--r-- 1 root root 270746 Dec 23 20:54 collage.jpg
+drwxr-xr-x 2 root root   4096 Dec 23 20:54 photos
